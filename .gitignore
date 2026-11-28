@@ -1,0 +1,13 @@
+# User credential data
+data/users.txt
+
+# Compiled executable files
+*.exe
+*.out
+*.o
+
+# Temporary files
+*.tmp
+
+# VS Code settings
+.vscode/
